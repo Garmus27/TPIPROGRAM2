@@ -194,4 +194,5 @@ CREATE TABLE empleados (
 * **Eliminación segura de legajo**: Usar opción 8 (por empleado) en lugar de opción 7 (por ID).
 
 *(El resto de las secciones ("Solución de Problemas", "Limitaciones Conocidas", etc.) se mantienen igual, ya que describen aspectos genéricos de la arquitectura JDBC que no cambian).*#   T P I P R O G R A M 2  
+ #   T P I P R O G R A M 2  
  
